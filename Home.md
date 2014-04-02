@@ -54,3 +54,4 @@ pidcat，另外对square及其他开源项目有很多贡献
 
 <br/>
 PS：目前在不同语言版本的维护上还是手动的，大家有节省人力的好建议欢迎反馈给我
+微博：[Trinea](https://weibo.com/trinea)&nbsp;&nbsp;&nbsp;&nbsp;主页：[www.trinea.cn](http://www.trinea.cn/)&nbsp;&nbsp;&nbsp;&nbsp;邮箱：[trinea.cn@gmail.com](mailto:trinea.cn@gmail.com)&nbsp;&nbsp;&nbsp;&nbsp;QQ：[717763774](http://wpa.qq.com/msgrd?v=3&uin=717763774&site=qq&menu=yes)  
