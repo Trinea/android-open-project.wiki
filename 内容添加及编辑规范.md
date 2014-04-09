@@ -33,13 +33,13 @@ Android自动滚动轮播循环的ViewPager
 
 ###3、个人及组织信息写法  
 第一行是`1.`加上个人或组织名，所有序号都是`1.`，因为markdown会自动递增做为序号    
-第二行是个人简单信息介绍  
+第二行是个人或组织信息介绍  
 第三行是`Github地址：`+ url  
 以上三行是必须的。后面可选行如下：  
 
  
 比较好的开源项目或产品；`代表作：`+文字  
-个人博客地址：`博客：`+url    
+个人博客或组织主页地址：`主页：`+url    
 其他介绍：`其他：+`文字  
 
 
@@ -50,7 +50,7 @@ vxcz就职于Square
 Github地址：https://github.com/JakeWharton  
 代表作：ActionBarSherlock，Android-ViewPagerIndicator，Nine Old Androids，SwipeToDismissNOA，hugo，butterknife，Android-DirectionalViewPager, scalpel    
 pidcat，另外对square及其他开源项目有很多贡献  
-博客：http://jakewharton.com/  
+主页：http://jakewharton.com/  
 ``` 
 
 <br/>
