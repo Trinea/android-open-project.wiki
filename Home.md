@@ -45,7 +45,8 @@ Android自动滚动轮播循环的ViewPager
 
 个人及组织信息写法示例  
 ``` markdown
-1. JakeWharton  vxcz就职于Square  
+1. JakeWharton  
+vxcz就职于Square  
 Github地址：https://github.com/JakeWharton  
 代表作：ActionBarSherlock，Android-ViewPagerIndicator，Nine Old Androids，SwipeToDismissNOA，hugo，butterknife，Android-DirectionalViewPager, scalpel    
 pidcat，另外对square及其他开源项目有很多贡献  
