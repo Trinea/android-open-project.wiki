@@ -52,4 +52,4 @@ HomePage: http://jakewharton.com/
 
 <br/>
 PS: Different language versions must be maintenanced manually now, if someone have good idea, please tell me.  
-Twitter: [trinea_cn@twitter](https://twitter.com/trinea_cn) Homepage: [www.trinea.cn](http://www.trinea.cn/) E-mail: [trinea.cn@gmail.com](mailto:trinea.cn@gmail.com) 
+Twitter: [trinea_cn@twitter](https://twitter.com/trinea_cn)&nbsp;&nbsp;&nbsp;&nbsp;Homepage: [www.trinea.cn](http://www.trinea.cn/)&nbsp;&nbsp;&nbsp;&nbsp;E-mail: [trinea.cn@gmail.com](mailto:trinea.cn@gmail.com) 
