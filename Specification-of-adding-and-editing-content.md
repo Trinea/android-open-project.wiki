@@ -13,7 +13,7 @@ Three lines above is necessary . Followed by optional lines as follows:
 
 Example APK Address: `Demo Apk: ` + url  
 Sample project addresses: `Demo Project: ` + url  
-Renderings: `Renderings:!` + `[Renderings](url)`  
+Renderings: `Renderings: ` + `![Renderings](url)`  
 API documentation or description Address: `Document: ` + url  
 Official website: `Official Website: ` + url  
 APP example: `Similar App: ` + text, indicate which use this open source project or have a similar effect.  
