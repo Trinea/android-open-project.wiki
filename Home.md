@@ -1,4 +1,5 @@
 ##内容添加及编辑规范
+English Version: [Specification of adding and editing content](https://github.com/Trinea/android-open-project/wiki/Specification-of-adding-and-editing-content)  
 整理一下添加新内容的规范，维持一个统一的格式，方便其他朋友添加以及后续做其他事。  
 
 ###1、分类标识  
