@@ -32,6 +32,15 @@ Android自动滚动轮播循环的ViewPager
 效果图：![Renderings](http://farm3.staticflickr.com/2843/12805132475_e595664a81_o.gif) 
 ``` 
 
+<br/>
+变更提交信息(Commit changes) Title格式：`Add projectName1, projectName2, projectName3`  
+Desc可不写，写则格式：
+``` markdown
+projectName1 desc1
+projectName2 desc2
+projectName3 desc3
+``` 
+
 ###3、个人及组织信息写法  
 第一行是`1.`加上个人或组织名，所有序号都是`1.`，因为markdown会自动递增做为序号    
 第二行是个人或组织信息介绍  
@@ -54,6 +63,23 @@ pidcat，另外对square及其他开源项目有很多贡献
 主页：http://jakewharton.com/  
 ``` 
 
+<br/>
+变更提交信息(Commit changes) Title格式：`Add name1, name2, name3`  
+Desc可不写，写则格式：
+``` markdown
+name1 desc1
+name2 desc2
+name3 desc3
+``` 
+
+###4、Commit changes  
+变更提交信息(Commit changes) Title格式：`Add projectName1, projectName2, projectName3`  
+Desc可不写，写则格式：
+``` markdown
+projectName1 desc1
+projectName2 desc2
+projectName3 desc3
+``` 
 <br/>
 PS：目前在不同语言版本的维护上还是手动的，大家有节省人力的好建议欢迎反馈给我  
 微博：[Trinea](https://weibo.com/trinea)&nbsp;&nbsp;&nbsp;&nbsp;主页：[www.trinea.cn](http://www.trinea.cn/)&nbsp;&nbsp;&nbsp;&nbsp;邮箱：[trinea.cn@gmail.com](mailto:trinea.cn@gmail.com)&nbsp;&nbsp;&nbsp;&nbsp;QQ：[717763774](http://wpa.qq.com/msgrd?v=3&uin=717763774&site=qq&menu=yes)  
