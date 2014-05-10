@@ -1,4 +1,4 @@
-Sort specification of adding new content to maintain a uniform format, facilitate other friends maintain it and do other things also.
+Sort standard of adding new content to maintain a uniform format, facilitate other friends maintain it and do other things also.
 
 ###1. Classification and Labelling
 Major classification with `##` tag , such as the current customed views classification.  
