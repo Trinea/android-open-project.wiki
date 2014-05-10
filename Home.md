@@ -14,7 +14,7 @@ English Version: [Specification of adding and editing content](https://github.co
 以上三行是必须的。后面可选行如下：  
 
 示例APK地址：`Demo地址：`+url  
-示例项目地址：`Demo项目地址：`+url  
+示例项目地址：`Demo项目：`+url  
 效果图：`效果图：`+`![Renderings](url)`   
 文档或API介绍地址：`文档介绍：`+url  
 官网地址：`官网网址：`+url  
