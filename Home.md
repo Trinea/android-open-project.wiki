@@ -27,7 +27,7 @@ APP示例：`APP示例：`+文字，表示哪些App用到这个项目或是有�
 Android自动滚动轮播循环的ViewPager  
 项目地址：https://github.com/Trinea/android-auto-scroll-view-pager  
 Demo地址：https://play.google.com/store/apps/details?id=cn.trinea.android.demo  
-Demo项目地址：https://github.com/Trinea/android-demo  
+Demo项目：https://github.com/Trinea/android-demo  
 文档介绍：http://www.trinea.cn/android/auto-scroll-view-pager/  
 效果图：![Renderings](http://farm3.staticflickr.com/2843/12805132475_e595664a81_o.gif) 
 ``` 
