@@ -7,6 +7,7 @@ English Version: [Specification of adding and editing content](https://github.co
 `第二行`：项目的功能介绍  
 `第三行`：`项目地址：`+ url  
 以上三行是必须的。其他可选信息如下：  
+PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
 `示例APK地址`：`Demo地址：`+url  
 `示例项目地址`：`Demo项目：`+url  
