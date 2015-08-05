@@ -9,21 +9,21 @@ English Version: [Specification of adding and editing content](https://github.co
 以上三行是必须的。其他可选信息如下：  
 PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
-`示例APK地址`：`Demo地址：`+url  
-`示例项目地址`：`Demo项目：`+url  
-`效果图`：`效果图：`+`![Renderings](url)`  
-`文档或API介绍地址`：`文档介绍：`+url  
-`官网地址`：`官网网址：`+url  
-`APP示例`：`APP示例：`+文字，表示哪些App用到这个项目或是有类似效果。  
+示例 APK 地址：`Demo 地址：`+url  
+示例项目地址：`Demo 项目：`+url  
+效果图：`效果图：`+`![Renderings](url)`  
+文档或 API 介绍地址：`文档介绍：`+url  
+官网地址：`官网网址：`+url  
+APP 示例：`APP 示例：`+文字，表示哪些 App 用到这个项目或是有类似效果。  
 在线演示地址：`在线演示：`+url  
 
 添加开源项目示例：  
 ``` markdown
 1. Android Auto Scroll ViewPager  
-Android自动滚动轮播循环的ViewPager  
+Android 自动滚动轮播循环的 ViewPager  
 项目地址：https://github.com/Trinea/android-auto-scroll-view-pager  
-Demo地址：https://play.google.com/store/apps/details?id=cn.trinea.android.demo  
-Demo项目：https://github.com/Trinea/android-demo  
+Demo 地址：https://play.google.com/store/apps/details?id=cn.trinea.android.demo  
+Demo 项目：https://github.com/Trinea/android-demo  
 文档介绍：http://www.trinea.cn/android/auto-scroll-view-pager/  
 效果图：![Renderings](http://farm3.staticflickr.com/2843/12805132475_e595664a81_o.gif) 
 ``` 
@@ -43,7 +43,7 @@ projectName3 desc3
 ###3、添加`个人及组织`规范
 `第一行`：`1.`加上个人或组织名，所有序号都是`1.`，Markdown 会自动递增做为序号  
 `第二行`：个人或组织信息介绍  
-`第三行`：`Github地址：`+ url  
+`第三行`：`Github 地址：`+ url  
 以上三行是必须的。其他可选信息如下：  
   
 `比较好的开源项目或产品`；`代表作：`+文字  
@@ -53,10 +53,10 @@ projectName3 desc3
 添加个人及组织信息示例  
 ``` markdown
 1. JakeWharton  
-就职于Square  
-Github地址：https://github.com/JakeWharton  
+就职于 Square  
+Github 地址：https://github.com/JakeWharton  
 代表作：ActionBarSherlock，Android-ViewPagerIndicator，Nine Old Androids，SwipeToDismissNOA，hugo，butterknife，Android-DirectionalViewPager, scalpel    
-pidcat，另外对square及其他开源项目有很多贡献  
+pidcat，另外对 square 及其他开源项目有很多贡献  
 主页：http://jakewharton.com/  
 ``` 
   
