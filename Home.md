@@ -1,3 +1,7 @@
+Hi，开源项目请添加到 [http://p.codekk.com/](http://p.codekk.com/)  
+
+目前这个库会慢慢减少维护，下面请忽略。
+
 ##内容添加及编辑规范
 English Version: [Specification of adding and editing content](https://github.com/Trinea/android-open-project/wiki/Standard-of-adding-and-editing-content)  
   
