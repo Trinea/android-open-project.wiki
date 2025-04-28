@@ -1,56 +1,76 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+###开源项目请添加到 [http://p.codekk.com/](http://p.codekk.com/add-project)，可以得到更多朋友的关注和反馈。
 
-  <h1> April 2025, we are facing financial problems
+这个库会慢慢减少维护。
 
- We're a small team building open-source for everyone</h1>
-
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
-
-  <h1>💸 Why we need help</h1>
-
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
-
-  <h1> Support us if you can</h1>
-
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
+##内容添加及编辑规范
+English Version: [Specification of adding and editing content](https://github.com/Trinea/android-open-project/wiki/Standard-of-adding-and-editing-content)  
   
-# ❤️ Support Our Open-Source Project
+为方便管理，添加开源项目请大家按照下面规范来  
+###1、添加`开源项目`规范 
+`第一行`：`1.`加上项目的项目名，所有项目都是`1.`，Markdown 会自动递增做为序号  
+`第二行`：项目的功能介绍  
+`第三行`：`项目地址：`+ url  
+以上三行是必须的。其他可选信息如下：  
+PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
+示例 APK 地址：`Demo 地址：`+url  
+示例项目地址：`Demo 项目：`+url  
+效果图：`效果图：`+`![Renderings](url)`  
+文档或 API 介绍地址：`文档介绍：`+url  
+官网地址：`官网网址：`+url  
+APP 示例：`APP 示例：`+文字，表示哪些 App 用到这个项目或是有类似效果。  
+在线演示地址：`在线演示：`+url  
 
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+添加开源项目示例：  
+``` markdown
+1. Android Auto Scroll ViewPager  
+Android 自动滚动轮播循环的 ViewPager  
+项目地址：https://github.com/Trinea/android-auto-scroll-view-pager  
+Demo 地址：https://play.google.com/store/apps/details?id=cn.trinea.android.demo  
+Demo 项目：https://github.com/Trinea/android-demo  
+文档介绍：http://www.trinea.cn/android/auto-scroll-view-pager/  
+效果图：![Renderings](http://farm3.staticflickr.com/2843/12805132475_e595664a81_o.gif) 
+``` 
 
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
-
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
-
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
+变更提交信息(Commit messages) Title 格式：`Add projectName1, projectName2, projectName3`  
+Desc 可不写，若写格式为：  
+``` markdown
+projectName1 desc1
+projectName2 desc2
+projectName3 desc3
+``` 
   
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
+###2、添加`分类`规范  
+大分类用`##`标记，如目前的个性化控件大分类  
+小分类用`####`标记，如个性化控件中的 ListView 小分类  
   
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+###3、添加`个人及组织`规范
+`第一行`：`1.`加上个人或组织名，所有序号都是`1.`，Markdown 会自动递增做为序号  
+`第二行`：个人或组织信息介绍  
+`第三行`：`Github 地址：`+ url  
+以上三行是必须的。其他可选信息如下：  
+  
+`比较好的开源项目或产品`；`代表作：`+文字  
+`个人博客或组织主页地址`：`主页：`+url    
+`其他介绍`：`其他：`+文字  
+  
+添加个人及组织信息示例  
+``` markdown
+1. JakeWharton  
+就职于 Square  
+Github 地址：https://github.com/JakeWharton  
+代表作：ActionBarSherlock，Android-ViewPagerIndicator，Nine Old Androids，SwipeToDismissNOA，hugo，butterknife，Android-DirectionalViewPager, scalpel    
+pidcat，另外对 square 及其他开源项目有很多贡献  
+主页：http://jakewharton.com/  
+``` 
+  
+变更提交信息(Commit messages) Title 格式：`Add name1, name2, name3`  
+Desc 可不写，若写格式为：  
+``` markdown
+name1 desc1
+name2 desc2
+name3 desc3
+``` 
+  
+PS：目前在不同语言版本的维护上还是手动的，大家有节省人力的好建议欢迎反馈给我  
+微博：[Trinea](https://weibo.com/trinea)&nbsp;&nbsp;&nbsp;&nbsp;主页：[www.trinea.cn](http://www.trinea.cn/)&nbsp;&nbsp;&nbsp;&nbsp;邮箱：[trinea.cn@gmail.com](mailto:trinea.cn@gmail.com)
